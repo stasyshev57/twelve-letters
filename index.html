@@ -44,6 +44,14 @@
   </footer>
 </main>
 
+<div class="admin-bar" id="admin-bar" hidden>
+  <span class="admin-tag">Режим проверки</span>
+  <label class="admin-check"><input type="checkbox" id="admin-all" checked> все окна открыты</label>
+  <label class="admin-sim">месяц <input type="month" id="admin-month"></label>
+  <button class="admin-btn" id="admin-real" type="button">реальное время</button>
+  <button class="admin-btn" id="admin-exit" type="button">выйти</button>
+</div>
+
 <div class="overlay" id="lock-modal" role="dialog" aria-modal="true" aria-labelledby="lock-title" hidden>
   <button class="overlay-close" type="button" data-close aria-label="Закрыть">
     <svg class="icon" aria-hidden="true"><use href="#i-x"/></svg>
@@ -89,5 +97,6 @@
 <noscript><p style="text-align:center;padding:40px;font-family:sans-serif">Для этого сайта нужен включённый JavaScript.</p></noscript>
 
 <script src="app.js"></script>
+<script src="app-ui.js"></script>
 </body>
 </html>
